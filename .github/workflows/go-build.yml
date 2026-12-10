@@ -50,7 +50,7 @@ jobs:
   docker:
     timeout-minutes: 30
     name: Docker
-    runs-on: tenki-standard-medium-4c-8g
+    runs-on: luxor-ubuntu-medium-4c-8g
     permissions:
       packages: write
       contents: read
@@ -99,7 +99,7 @@ jobs:
   linux:
     timeout-minutes: 15
     name: Build Linux
-    runs-on: tenki-standard-medium-4c-8g
+    runs-on: luxor-ubuntu-medium-4c-8g
     strategy:
       matrix:
         go-arch: [amd64, arm64]
@@ -273,7 +273,7 @@ jobs:
           name: ${{ env.RELEASE_NAME}}
           path: release/*
   combine-release-assets:
-    runs-on: tenki-standard-small-2c-4g
+    runs-on: luxor-ubuntu-small-2c-4g
     needs: [linux, macos, windows]
     steps:
       - name: Merge Artifacts

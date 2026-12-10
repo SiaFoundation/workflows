@@ -23,7 +23,7 @@ on:
 
 jobs:
   dispatch:
-    runs-on: tenki-standard-small-2c-4g
+    runs-on: luxor-ubuntu-small-2c-4g
     steps:
       - name: Dispatch
         uses: peter-evans/repository-dispatch@28959ce8df70de7be546dd1250a005dd32156697 # v4.0.1

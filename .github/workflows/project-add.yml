@@ -7,7 +7,7 @@ jobs:
   add-to-project:
     if: github.actor != 'dependabot[bot]' && github.event.pull_request.head.repo.owner.login == github.repository_owner
     name: Add issue to project
-    runs-on: tenki-standard-small-2c-4g
+    runs-on: luxor-ubuntu-small-2c-4g
     steps:
       - uses: actions/add-to-project@f2c1f1fa649a891be84948ea89b5dfba1526ef05 # v2.0.1
         with:
